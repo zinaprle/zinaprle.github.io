@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One More Block Support</title>
+<meta name="claude:search" content="The support page of the mobile pixel mining game One More Block, in English and Bosnian: what the game is, answers to common questions about saves, ads, restoring the Remove ads purchase and privacy settings, and how to reach the developer. A dark mine-coloured page with a wooden header and gold headings.">
+<meta name="description" content="One More Block: a pixel mining adventure. Support, questions and contact.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, a small game's home and help page
+   IDEA the mine shaft: a wooden plank header, then layers of earth going down, each one a question
+   PICTURE the icon large on the plank with the name in gold
+   COLOUR earth #1b130c, cream ink, gold #f2c14e, wood #7a4c22
+   TYPE Pixelify Sans display + Inter text
+   LAYOUT plank band with icon and pitch, then questions in two columns on laptop, one on phone */
+:root{--bg:#1b130c;--ink:#f3e6cf;--dim:#c9b08c;--gold:#f2c14e;--wood:#7a4c22;--wood2:#5a371c;--line:#3a2817}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--gold)}
+.plank{background:repeating-linear-gradient(180deg,var(--wood) 0 30px,var(--wood2) 30px 32px);border-bottom:4px solid #2a180a;padding:36px max(5vw,16px)}
+.head{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center}
+.head img{width:clamp(96px,16vw,148px);height:auto;border:5px solid #2a180a;image-rendering:pixelated}
+h1{font:600 clamp(34px,7vw,56px)/1.05 "Pixelify Sans",Inter,sans-serif;color:var(--gold);margin:0;text-shadow:0 3px 0 #2a180a}
+.pitch{margin:8px 0 0;color:#fbefd8;font-size:17px;max-width:56ch}
+main{max-width:1000px;margin:0 auto;padding:24px max(5vw,16px) 56px}
+.lang{display:flex;gap:8px;margin-bottom:12px}
+.lang button{font:600 15px Inter,sans-serif;padding:10px 16px;border-radius:8px;border:2px solid var(--line);background:#271b11;color:var(--ink);cursor:pointer;min-height:44px}
+.lang button[aria-pressed=true]{background:var(--gold);color:#2a180a;border-color:var(--gold)}
+h2{font:600 26px/1.2 "Pixelify Sans",Inter,sans-serif;color:var(--gold);margin:28px 0 12px}
+.qa{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}
+.q{background:#271b11;border:2px solid var(--line);border-left:6px solid var(--wood);border-radius:10px;padding:14px 18px}
+.q h3{margin:0 0 6px;font-size:17px}
+.q p{margin:0;color:#ead9bd}
+[data-l]{display:none}
+body.en [data-l=en],body.bs [data-l=bs]{display:block}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.links a{display:inline-block;padding:12px 18px;border-radius:8px;background:var(--gold);color:#2a180a;font-weight:600;text-decoration:none}
+footer{border-top:2px solid var(--line);margin-top:40px;padding-top:16px;color:var(--dim)}
+@media(max-width:520px){.head{grid-template-columns:1fr}}
+</style>
+</head>
+<body class="en">
+<div class="plank"><div class="head">
+<img src="icon.png" alt="One More Block icon">
+<div>
+<h1>One More Block</h1>
+<p class="pitch" data-l="en">Dig down from a quiet village, follow the stairs into the mine and see how deep you can go. Ores, caves, chests, a geo-scanner, a lift, monsters and one more block, always.</p>
+<p class="pitch" data-l="bs">Kopaj od mirnog sela, siđi stepenicama u rudnik i vidi koliko duboko možeš stići. Rude, pećine, škrinje, geo-skener, lift, čudovišta i još jedan blok, uvijek.</p>
+</div>
+</div></div>
+<main>
+<div class="lang">
+<button id="b-en" aria-pressed="true" onclick="setL('en')">English</button>
+<button id="b-bs" aria-pressed="false" onclick="setL('bs')">Bosanski</button>
+</div>
+
+<section data-l="en">
+<h2>Questions</h2>
+<div class="qa">
+<div class="q"><h3>Where is my progress saved?</h3><p>On your phone, in up to three save slots. There is no account, so deleting the game deletes the progress.</p></div>
+<div class="q"><h3>I bought "Remove ads" and they came back</h3><p>Open Pause → Privacy &amp; purchases → Restore purchases, signed in with the same Apple ID or Google account you bought it with.</p></div>
+<div class="q"><h3>How do I change ad privacy?</h3><p>Pause → Privacy &amp; purchases → Privacy settings (shown where the law asks for it). On iPhone you can also allow or stop tracking in Settings → Privacy &amp; Security → Tracking.</p></div>
+<div class="q"><h3>Do I have to watch ads?</h3><p>No. Videos are always your choice and give a bonus (a free pearl, coins, bringing your bag home). With "Remove ads" you get the bonus without the video.</p></div>
+<div class="q"><h3>No ad loads</h3><p>Ads need an internet connection. Without one the game works normally, only the video bonuses wait.</p></div>
+<div class="q"><h3>Language</h3><p>The game is in English and Bosnian. Switch it in Pause → Language.</p></div>
+</div>
+<h2>Contact</h2>
+<p>Found a bug or have an idea? Write to the developer email shown on the game's App Store or Google Play page. Please add your phone model and what happened.</p>
+</section>
+
+<section data-l="bs">
+<h2>Pitanja</h2>
+<div class="qa">
+<div class="q"><h3>Gdje se snima napredak?</h3><p>Na tvom telefonu, u najviše tri slota. Nema korisničkog računa, pa brisanje igre briše i napredak.</p></div>
+<div class="q"><h3>Kupio sam "Ukloni reklame", a reklame su se vratile</h3><p>Otvori Pauza → Privatnost i kupovine → Vrati kupovine, prijavljen istim Apple ID-om ili Google računom kojim si kupio.</p></div>
+<div class="q"><h3>Kako promijeniti privatnost reklama?</h3><p>Pauza → Privatnost i kupovine → Postavke privatnosti (vidi se tamo gdje to zakon traži). Na iPhone-u praćenje možeš dozvoliti ili zabraniti i u Settings → Privacy &amp; Security → Tracking.</p></div>
+<div class="q"><h3>Moram li gledati reklame?</h3><p>Ne. Video uvijek biraš sam i daje bonus (besplatan biser, novac, ranac kući). Uz "Ukloni reklame" bonus dobiješ bez videa.</p></div>
+<div class="q"><h3>Reklama se ne učitava</h3><p>Reklame trebaju internet. Bez njega igra radi normalno, samo video bonusi čekaju.</p></div>
+<div class="q"><h3>Jezik</h3><p>Igra je na engleskom i bosanskom. Mijenja se u Pauza → Jezik.</p></div>
+</div>
+<h2>Kontakt</h2>
+<p>Našao si grešku ili imaš ideju? Piši na email developera naveden na stranici igre u App Store-u ili Google Play-u. Dodaj model telefona i šta se desilo.</p>
+</section>
+
+<div class="links"><a href="privacy.html" id="pp">Privacy Policy</a></div>
+<footer>© 2026 One More Block</footer>
+</main>
+<script>
+{
+function setL(l){document.body.className=l;document.documentElement.lang=l;document.getElementById('b-en').setAttribute('aria-pressed',l==='en');document.getElementById('b-bs').setAttribute('aria-pressed',l==='bs');const p=document.getElementById('pp');p.textContent=l==='bs'?'Politika privatnosti':'Privacy Policy';p.href=l==='bs'?'privacy.html#bs':'privacy.html';}
+window.setL=setL;
+if(/^(bs|hr|sr)/.test(navigator.language||'')||location.hash==='#bs')setL('bs');
+}
+</script>
+</body>
+</html>
